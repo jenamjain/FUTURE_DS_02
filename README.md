@@ -14,7 +14,7 @@ This task demonstrates my ability to use **Power BI** and **Excel** to visualize
 
 ---
 
-## 📊 Project Overview  
+## 📊 Project Overview...
 The **Social Media Performance Dashboard** provides detailed insights into audience engagement, platform performance, and post reach.  
 It allows marketing teams to **track trends**, **compare performance across platforms**, and **optimize content strategy** based on data.  
 
